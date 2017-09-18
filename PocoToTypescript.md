@@ -1,5 +1,3 @@
-# PocoToTypescript
-
 PocoToTypescriptGenerator.exe [c# file(s) / folder(s)] ...  [options]:
 
 Generates typescript definition files from files or folder containing c# files.
